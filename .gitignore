@@ -1,0 +1,9 @@
+/vendor
+/public/storage
+/storage/app/private/*
+/bootstrap/cache/*
+.env
+.phpunit.result.cache
+*.log
+/.idea
+/.vscode
